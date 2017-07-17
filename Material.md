@@ -19,7 +19,7 @@ While materials are mainly used to change the objects color, there are also a va
  * **Receives Shadows** -  If unchecked material will not receive shadows from objects
 
 
-Special Material Types
+## Special Material Types
 
  * **Changing Material** - Allows the material to change diffuse colors over time.
 
