@@ -18,6 +18,5 @@ Dragging a sound effect to the scene will create a block with a Sound component 
 * **Volume** - Maximum volume of the sound
 * **Distance** - Radius of the emitter where the sound will be heard at 100%
 * **Rolloff** - Radius past the distance where the sound will trail off to silence
-* **[[Eventline]]** - When empty sound will loop continuously. When set, the sound will be triggered on each event.
-
+* **[[Eventline]]** - When empty the sound will loop continuously. When set, the sound will be triggered on each event.
 
