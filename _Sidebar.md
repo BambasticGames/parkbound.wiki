@@ -1,10 +1,5 @@
 # Table of Contents
-  * **Player Manual**
-    * [[General]]
-    * [[Controls]]
-    * [[Star Challenges]]
-    * [[Items]]
-    * [[Special Objects]]
+  * **[[Player Manual]]**
   * **Level Editor**
     * [[Introduction]]
     * [[Scene]]
