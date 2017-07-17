@@ -1,1 +1,1 @@
-Welcome to the parkbound wiki!
+Welcome to the Park Bound wiki! Currently under construction.
