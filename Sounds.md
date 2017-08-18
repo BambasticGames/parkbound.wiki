@@ -12,11 +12,4 @@ The game currently supports algorithmically created sound effects that can be cr
 
 # Sound Instances
 
-Dragging a sound effect to the scene will create a block with a Sound component with the following parameters:
-
-* **Sound Link** - A link to the sound effect that will be played
-* **Volume** - Maximum volume of the sound
-* **Distance** - Radius of the emitter where the sound will be heard at 100%
-* **Rolloff** - Radius past the distance where the sound will trail off to silence
-* **[[Eventline]]** - When empty the sound will loop continuously. When set, the sound will be triggered on each event.
-
+Dragging a sound effect to the scene will create a block with a [[Sound]] component.
