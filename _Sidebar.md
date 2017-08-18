@@ -2,6 +2,8 @@
   * **[[Player Manual]]**
   * **Level Editor**
     * [[Introduction]]
+    * [[Libraries]]
+    * [[Special Objects]]
     * [[Scene]]
       * [[Transform]]
       * [[Motion]]
@@ -22,3 +24,4 @@
       * [[Prefabs]]
       * [[Environment]]
     * [[Zone Properties]]
+
