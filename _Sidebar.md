@@ -4,12 +4,12 @@
     * [[Introduction]]
     * [[Libraries]]
     * [[Special Objects]]
-    * [[Scene]]
+    * **Scene**
       * [[Transform]]
       * [[Motion]]
       * [[Clones]]
       * [[Effects]]
-    * [[Data Types]]
+    * **Data Types**
       * [[Graphs]]
       * [[Materials]]
       * [[Shapes]]
