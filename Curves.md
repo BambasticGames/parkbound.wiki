@@ -12,7 +12,7 @@ A curve object allows many components to use the same curve data while also appl
 
 * **Scale** Stretches the curve on the X,Y,Z axis. This allows the curve to be scaled while still allowing curve shapes to be created with the same radius across the entire shape.
 
-*Note*: The Curve Shape button is simply a shortcut to creating a new [Capsule] with a Capsule-Curve component linked to the selected curve.
+*Note*: The Curve Shape button is simply a shortcut to creating a new [[Capsule]] with a Capsule-Curve component linked to the selected curve.
 
 ### Curve Line
 A curve line is a visualization of a curve in the scene. Curve lines have a special [[Line Draw]] component that draws the path of the curve rather than the path of it's own motion in the scene.
