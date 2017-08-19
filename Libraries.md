@@ -1,0 +1,11 @@
+Libraries allow players to create and share prefabs with to the community. Libraries are a collection of zones where each zone includes a specific type of prefab. The game ensures players have the most recent version of the subscribed libraries when the application is launched.
+
+### Using Libraries
+To use another player's library you must subscribe to using the Steam Workshop pages. Eventually an interface will be added so library subscriptions can be done in game. For now, all uploaded libraries are viewable [here](http://steamcommunity.com/workshop/browse/?appid=611830&requiredtags[]=Library). All players automatically have access to the "core" library by default. It includes categories such as platforms, traps, trees, decorations, etc. Once you subscribe to a library all categories in the library are shown on the "Add" panel in the level editor.
+
+When you use a prefab from a library a copy is created in the level. Prefabs changed or removed in another player's library will not change the prefabs already added to levels. The editor will use the existing prefab if game finds an identical prefab already inside the level that matches the one being imported from the library.
+
+### Uploading a Library
+Library categories are structured and created the same way zones are created. To include a zone in your library use the 'Add / Remove' button under 'Your Library' in the Build section of the main menu for the level editor. When a zone is added to the library it will have a book icon next to its name. All zones marked as part of a library are shown in the 'New Library Preview' section of the Library panel as well. If you want to share prefabs in a level you created for your park you can also include it in your library, although it is not required.
+
+The author of the Library can choose how the library is structured. Objects can be grouped together by function, such as trees, traps, and platforms. Or objects could be grouped by theme where they players can create full level of a particular style.
